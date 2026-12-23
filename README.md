@@ -1,6 +1,6 @@
 # Oleh Shulha
 
-Computer Science student at the University at Albany. I write Rust, TypeScript and C#, and right now I'm building [Modrex](https://modrex.net), a mod manager for Windows and Linux, and co-maintaining [Refract](https://refractmc.net), a Minecraft launcher. Looking for a software engineering internship.
+Computer Science student at the University at Albany. I write Rust, TypeScript and C#, and right now I'm building [Modrex](https://modrex.net), a mod manager for Windows and Linux, and co-maintaining [Refract](https://refractmc.net), a Minecraft launcher. Looking for a software engineering internship for summer 2027.
 
 [shulha.dev](https://shulha.dev) · [LinkedIn](https://www.linkedin.com/in/oleh-shulha)
 
@@ -22,12 +22,12 @@ Everything I've built and contributed to: [shulha.dev/#projects](https://shulha.
 ## GitHub stats
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://oleh-github-stats.vercel.app/api?username=ShulhaOleh&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&border_radius=0&bg_color=282828&title_color=fe8019&icon_color=fe8019&ring_color=fe8019&text_color=ebdbb2" />
-  <source media="(prefers-color-scheme: light)" srcset="https://oleh-github-stats.vercel.app/api?username=ShulhaOleh&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&border_radius=0&bg_color=fbf1c7&title_color=af3a03&icon_color=af3a03&ring_color=af3a03&text_color=3c3836" />
-  <img src="https://oleh-github-stats.vercel.app/api?username=ShulhaOleh&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&border_radius=0&bg_color=282828&title_color=fe8019&icon_color=fe8019&ring_color=fe8019&text_color=ebdbb2" alt="GitHub stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://oleh-github-stats.vercel.app/api?username=ShulhaOleh&show_icons=true&hide=issues&line_height=29&count_private=true&include_all_commits=true&hide_border=true&border_radius=0&bg_color=1d2021&title_color=fe8019&icon_color=fe8019&ring_color=fe8019&text_color=ebdbb2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://oleh-github-stats.vercel.app/api?username=ShulhaOleh&show_icons=true&hide=issues&line_height=29&count_private=true&include_all_commits=true&hide_border=true&border_radius=0&bg_color=f9f5d7&title_color=af3a03&icon_color=af3a03&ring_color=af3a03&text_color=3c3836" />
+  <img src="https://oleh-github-stats.vercel.app/api?username=ShulhaOleh&show_icons=true&hide=issues&line_height=29&count_private=true&include_all_commits=true&hide_border=true&border_radius=0&bg_color=1d2021&title_color=fe8019&icon_color=fe8019&ring_color=fe8019&text_color=ebdbb2" alt="GitHub stats" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://oleh-github-stats.vercel.app/api/top-langs/?username=ShulhaOleh&layout=compact&count_private=true&hide_border=true&border_radius=0&bg_color=282828&title_color=fe8019&icon_color=fe8019&ring_color=fe8019&text_color=ebdbb2" />
-  <source media="(prefers-color-scheme: light)" srcset="https://oleh-github-stats.vercel.app/api/top-langs/?username=ShulhaOleh&layout=compact&count_private=true&hide_border=true&border_radius=0&bg_color=fbf1c7&title_color=af3a03&icon_color=af3a03&ring_color=af3a03&text_color=3c3836" />
-  <img src="https://oleh-github-stats.vercel.app/api/top-langs/?username=ShulhaOleh&layout=compact&count_private=true&hide_border=true&border_radius=0&bg_color=282828&title_color=fe8019&icon_color=fe8019&ring_color=fe8019&text_color=ebdbb2" alt="Top languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://oleh-github-stats.vercel.app/api/top-langs/?username=ShulhaOleh&layout=compact&langs_count=8&count_private=true&hide_border=true&border_radius=0&bg_color=1d2021&title_color=fe8019&icon_color=fe8019&ring_color=fe8019&text_color=ebdbb2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://oleh-github-stats.vercel.app/api/top-langs/?username=ShulhaOleh&layout=compact&langs_count=8&count_private=true&hide_border=true&border_radius=0&bg_color=f9f5d7&title_color=af3a03&icon_color=af3a03&ring_color=af3a03&text_color=3c3836" />
+  <img src="https://oleh-github-stats.vercel.app/api/top-langs/?username=ShulhaOleh&layout=compact&langs_count=8&count_private=true&hide_border=true&border_radius=0&bg_color=1d2021&title_color=fe8019&icon_color=fe8019&ring_color=fe8019&text_color=ebdbb2" alt="Top languages" />
 </picture>
